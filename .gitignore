@@ -16,3 +16,4 @@ node_modules
 /dist/
 /tests/integration/*/dist/
 /spec/tmp/*
+config.bat
